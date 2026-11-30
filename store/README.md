@@ -89,7 +89,7 @@ All JavaScript is bundled in the package. The extension makes API requests that 
 ### 隐私权政策网址
 
 ```
-https://github.com/haoyu1zhang/aitra/blob/main/PRIVACY.md
+https://haoyu1zhang.github.io/aitra/privacy.html
 ```
 
 ## 给审核人员的说明（Test instructions）
