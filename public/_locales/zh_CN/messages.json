@@ -1,6 +1,6 @@
 {
   "extDescription": {
-    "message": "划词翻译：选中网页文本即可用 AI 模型或 DeepL 翻译，结果显示在选区旁边。"
+    "message": "划词翻译：选中网页文字，译文就显示在旁边。默认用 Chrome 内置的本地翻译，也可以接入自己的 AI 接口或 DeepL。"
   },
   "commandTranslate": {
     "message": "翻译当前选中的文本"

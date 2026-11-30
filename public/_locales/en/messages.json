@@ -1,6 +1,6 @@
 {
   "extDescription": {
-    "message": "Select text on any page and translate it with an AI model or DeepL. The result appears right next to the selection."
+    "message": "Select text on any page and see the translation right beside it. Uses Chrome's on-device translator, or your own AI or DeepL key."
   },
   "commandTranslate": {
     "message": "Translate the selected text"

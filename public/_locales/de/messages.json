@@ -1,6 +1,6 @@
 {
   "extDescription": {
-    "message": "Text auf jeder Seite markieren und mit einem KI-Modell oder DeepL übersetzen. Das Ergebnis erscheint direkt neben der Auswahl."
+    "message": "Text markieren und die Übersetzung direkt daneben lesen. Mit Chromes lokalem Übersetzer oder eigenem KI- bzw. DeepL-Schlüssel."
   },
   "commandTranslate": {
     "message": "Markierten Text übersetzen"

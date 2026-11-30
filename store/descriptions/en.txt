@@ -1,0 +1,23 @@
+Aitra shows the translation right next to the text you select, so you can keep reading without switching tabs or copying anything.
+
+HOW IT WORKS
+• Select text on any page and click the small button that appears.
+• Or press Alt+T, or right-click and choose "Translate selection".
+• The translation appears in a small card that you can drag, copy or close.
+
+TRANSLATION SERVICES
+• Chrome built-in (default): Chrome's on-device translator. Free, no account and no API key, and the text stays on your computer. Needs desktop Chrome 138 or later. The language model downloads automatically the first time you click on a page; you can turn this off in the settings.
+• AI API: use your own key for DeepSeek, OpenAI or any OpenAI-compatible endpoint. Save several APIs and switch between them at any time. Reasoning modes are turned off so translations come back quickly.
+• DeepL: use your own DeepL API key (Free or Pro).
+
+DETAILS
+• Interface in English, Chinese, Spanish, Japanese, Korean, Italian, German and French.
+• Translations are cached on your device, so the same text is not requested twice.
+• The button does not appear while you are typing in text boxes or editors.
+
+PRIVACY
+• No servers, no accounts, no analytics.
+• API keys are stored only in your browser's local storage and are sent only to the service they belong to.
+• With Chrome built-in translation nothing leaves your device. With an AI API or DeepL, the selected text is sent to the service you chose.
+
+Source code: https://github.com/haoyu1zhang/aitra

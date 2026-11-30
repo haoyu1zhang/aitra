@@ -1,6 +1,6 @@
 {
   "extDescription": {
-    "message": "ページの文字を選ぶだけで、AI モデルや DeepL で翻訳。訳文は選んだ文字のすぐ横に表示されます。"
+    "message": "ページの文字を選ぶと、すぐ横に訳文を表示。Chrome 内蔵のローカル翻訳のほか、自分の AI や DeepL の API キーも使えます。"
   },
   "commandTranslate": {
     "message": "選んだ文字を翻訳"

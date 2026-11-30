@@ -1,0 +1,23 @@
+Aitra zeigt die Übersetzung direkt neben dem markierten Text. So liest du einfach weiter, ohne den Tab zu wechseln oder etwas zu kopieren.
+
+SO FUNKTIONIERT ES
+• Markiere Text auf einer beliebigen Seite und klicke auf die kleine Schaltfläche, die erscheint.
+• Oder drücke Alt+T bzw. wähle per Rechtsklick „Auswahl übersetzen“.
+• Die Übersetzung erscheint in einer kleinen Karte, die du verschieben, kopieren oder schließen kannst.
+
+ÜBERSETZUNGSDIENSTE
+• In Chrome integriert (Standard): Chromes lokaler Übersetzer. Kostenlos, ohne Konto und ohne API-Schlüssel, und der Text bleibt auf deinem Computer. Erfordert Chrome für den Desktop ab Version 138. Das Sprachmodell wird automatisch heruntergeladen, wenn du zum ersten Mal auf eine Seite klickst; das lässt sich in den Einstellungen abschalten.
+• KI-API: Nutze deinen eigenen Schlüssel für DeepSeek, OpenAI oder einen OpenAI-kompatiblen Dienst. Speichere mehrere APIs und wechsle jederzeit zwischen ihnen. Reasoning-Modi sind abgeschaltet, damit Übersetzungen schnell ankommen.
+• DeepL: Nutze deinen eigenen DeepL-API-Schlüssel (Free oder Pro).
+
+DETAILS
+• Oberfläche auf Englisch, Chinesisch, Spanisch, Japanisch, Koreanisch, Italienisch, Deutsch und Französisch.
+• Übersetzungen werden auf deinem Gerät zwischengespeichert, derselbe Text wird also nicht zweimal angefragt.
+• Beim Tippen in Textfeldern oder Editoren erscheint die Schaltfläche nicht.
+
+DATENSCHUTZ
+• Keine Server, keine Konten, keine Statistik.
+• API-Schlüssel werden nur im lokalen Speicher des Browsers abgelegt und nur an den zugehörigen Dienst gesendet.
+• Mit der in Chrome integrierten Übersetzung verlässt nichts dein Gerät. Mit einer KI-API oder DeepL wird der markierte Text an den gewählten Dienst gesendet.
+
+Quellcode: https://github.com/haoyu1zhang/aitra

@@ -1,6 +1,47 @@
+# Aitra Privacy Policy
+
+Last updated: 2026-11-30
+
+[中文版本](#aitra-隐私说明)
+
+Aitra is a browser extension that runs locally. It has no server of its own and no account system.
+
+## What data it handles
+
+- **The text you select on a web page.** It is read only when you click the translate button, press the shortcut or use the context menu, and only to translate it.
+- **Settings and API keys.** Stored in the browser's `chrome.storage.local`, on this device only. They are not synced to other devices.
+- **Translation cache.** Source text and its translation are stored on this device, up to 500 entries. You can clear them on the settings page.
+
+## Where data is sent
+
+- With the default Chrome built-in translation, the text is translated on your device by the browser's own model and is not sent to any server. (The first time a language pair is used, Chrome downloads the translation model from Google. The browser does this itself and the download does not include your selected text.)
+- With any other translation service, the selected text and the matching API key are sent to the one service you chose in the settings:
+  - DeepSeek: `api.deepseek.com`
+  - OpenAI: `api.openai.com`
+  - DeepL: `api.deepl.com` or `api-free.deepl.com`
+  - Custom endpoint: the address you entered
+- How those services store and use data is governed by their own privacy policies.
+
+## What it does not do
+
+- It does not collect browsing history or read page content you have not selected.
+- It has no analytics, tracking or third-party scripts.
+- It does not sell or transfer any data.
+- It does not load remote code.
+
+## Deleting data
+
+Click "Clear cache" on the settings page to delete all cached translations. Uninstalling the extension deletes all settings, API keys and cache.
+
+## Contact
+
+Questions about this policy: open an issue at https://github.com/haoyu1zhang/aitra/issues
+
+---
+
 # Aitra 隐私说明
 
-最后更新：2026-11-17
+最后更新：2026-11-30
 
 Aitra 是一个在本地运行的浏览器扩展，没有自己的服务器，也没有账号系统。
 
@@ -30,3 +71,7 @@ Aitra 是一个在本地运行的浏览器扩展，没有自己的服务器，�
 ## 删除数据
 
 在设置页点击“清理缓存”可以删除所有翻译缓存；卸载扩展会删除全部设置、API Key 和缓存。
+
+## 联系方式
+
+对本说明有疑问，可以在 https://github.com/haoyu1zhang/aitra/issues 提 issue。

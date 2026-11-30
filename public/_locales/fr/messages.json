@@ -1,6 +1,6 @@
 {
   "extDescription": {
-    "message": "Sélectionnez du texte sur n’importe quelle page et traduisez-le avec un modèle d’IA ou DeepL. Le résultat s’affiche à côté de la sélection."
+    "message": "Sélectionnez du texte et lisez la traduction juste à côté. Traducteur local de Chrome, ou votre propre clé d’IA ou DeepL."
   },
   "commandTranslate": {
     "message": "Traduire le texte sélectionné"
