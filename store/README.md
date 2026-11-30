@@ -7,6 +7,7 @@ store/
   descriptions/<语言>.txt         详细描述，8 种语言，纯文本
   screenshots/en/1-5.png         1280×800，英文界面（默认语言用）
   screenshots/zh_CN/1-5.png      1280×800，中文界面
+  store-icon-128.png             商店图标
   promo-small-440x280.png        小型宣传图（必填）
   promo-marquee-1400x560.png     顶部大图（可选）
 ```
@@ -24,7 +25,7 @@ store/
 | 详细描述 | 在页面顶部切换语言，分别粘贴 `descriptions/` 里对应的文件。en、zh_CN、es、fr、it、de、ja、ko 各一份 |
 | 类别 | Productivity → Tools |
 | 语言 | English（默认） |
-| 商店图标 | 使用扩展包里的 128×128 图标；如需单独上传，用 `public/icon/128.png` |
+| 商店图标 | `store-icon-128.png`：128×128，图案 96×96，四周各留 16px 透明边，符合商店图标规范 |
 | 截图 | 默认（English）上传 `screenshots/en/` 的 5 张；切换到“中文（中国）”上传 `screenshots/zh_CN/` 的 5 张。其他语言没有单独上传截图时会显示英文那组 |
 | 小型宣传图 | `promo-small-440x280.png`（不能按语言区分） |
 | 顶部大图 | `promo-marquee-1400x560.png`（可选） |
